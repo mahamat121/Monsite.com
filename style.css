@@ -1,0 +1,123 @@
+/* ===== Style général ===== */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  /* ===== MENU ===== */
+  nav {
+    background-color: #2c3e50;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+  }
+  
+  nav ul li {
+    margin: 0 20px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: #3498db;
+  }
+  
+  /* ===== Sections ===== */
+  section {
+    padding: 60px 20px;
+  }
+  
+  /* ===== Titres ===== */
+  h1, h2 {
+    color: #2c3e50;
+  }
+  
+  /* ===== Paragraphes ===== */
+  p {
+    font-size: 18px;
+    color: #34495e;
+  }
+  
+  /* ===== Bouton ===== */
+  button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #2980b9;
+    transform: scale(1.1);
+  }
+  
+  /* ===== Image ronde ===== */
+  .photo {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: block;
+    margin: 30px auto;
+    object-fit: cover;
+    border: 4px solid #3498db;
+  }
+  
+  /* ===== Images galerie ===== */
+  .photo-galerie {
+    width: 200px;
+    height: 200px;
+    margin: 15px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #3498db;
+  }
+  
+  /* ===== Footer ===== */
+  footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+  }
+/* ===== Animation au survol des images ===== */
+.photo, .photo-galerie {
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .photo:hover, .photo-galerie:hover {
+    transform: scale(1.1); /* Agrandit l'image */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3); /* Ombre douce */
+  }
+/* ===== Section cachée par défaut ===== */
+section {
+    opacity: 0;
+    transform: translateY(50px); /* Décalage vers le bas */
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  
+  /* ===== Section visible ===== */
+  section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+      
